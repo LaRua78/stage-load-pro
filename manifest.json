@@ -1,0 +1,22 @@
+
+{
+  "short_name": "StageLoad",
+  "name": "StageLoad Pro - Engenharia de Palco",
+  "id": "com.stageload.pro.v1",
+"icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/990/990403.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/index.html",
+  "display": "fullscreen",
+  "display_override": ["window-controls-overlay", "minimal-ui"],
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a",
+  "orientation": "portrait-primary",
+  "scope": "./",
+  "description": "Calculador profissional de carga elétrica para iluminação de espetáculos e eventos."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "StageLoad Pro - Engenharia de Palco",
+  "description": "Ferramenta avançada para cálculo de carga elétrica e distribuição em varas de iluminação. Compatível com instalação offline PWA em Android e iOS.",
+  "requestFramePermissions": []
+}
